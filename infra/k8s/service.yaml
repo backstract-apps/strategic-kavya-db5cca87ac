@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: strategic-kavya-db5cca87ac-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: strategic-kavya-db5cca87ac
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
